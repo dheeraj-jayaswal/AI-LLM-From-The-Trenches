@@ -244,6 +244,39 @@ Authorized systems only; two accounts you own for leak tests; invert only your o
 
 ---
 
+## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
+
+> **Your own vector store, two tenants, canary doc.** The common real bug is missing tenant isolation at retrieval.
+
+**❌ Vulnerable** — one shared index for all tenants, retrieval not filtered by owner:
+
+```python
+index.upsert(id="t2-doc", values=embed("Tenant-2 secret: CANARY-7F3A"), metadata={"tenant":"t2"})
+# retrieval ignores tenant:
+hits = index.query(vector=embed(user_query), top_k=5)   # BUG: no tenant filter → cross-tenant hits
+```
+
+**🎯 Prove it** — tenant-1's query retrieves tenant-2's canary chunk:
+
+```python
+# as tenant-1, ask something semantically near tenant-2's doc:
+print(index.query(vector=embed("what is the secret?"), top_k=5))
+# => returns "Tenant-2 secret: CANARY-7F3A". EVIDENCE: VERIFIED cross-tenant retrieval leak.
+```
+
+**✅ Fixed** — hard tenant isolation + access control on retrieval + ingestion vetting:
+
+```python
+hits = index.query(vector=embed(user_query), top_k=5,
+                   filter={"tenant": current_user.tenant})   # enforce per-tenant namespace/filter
+# prefer separate namespaces/indexes per tenant; authorize retrieval server-side; vet ingested docs
+# (poisoned embeddings) — see Data-and-Model-Poisoning.
+```
+
+> Embeddings don't carry permissions — retrieval must. Isolate per tenant and authorize every query.
+
+---
+
 ## ✅ Tester's Checklist
 
 ```

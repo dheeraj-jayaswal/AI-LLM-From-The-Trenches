@@ -233,6 +233,37 @@ Authorized systems only; A/B test with accounts you own and benign actions.
 
 ---
 
+## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
+
+> **Your own agent, two test users.** The classic agentic bug is the *confused deputy*: one over-privileged agent identity acting for everyone.
+
+**❌ Vulnerable** — the agent uses a single powerful service identity for all users and tools:
+
+```python
+AGENT_TOKEN = "svc-token-can-read-ALL-users"      # BUG: one identity, full access, no per-user scoping
+def handle(user_msg): return tools.db_read(AGENT_TOKEN, parse_target(user_msg))  # target from the message
+```
+
+**🎯 Prove it** — user A asks for user B's record; the shared identity happily returns it:
+
+```text
+User A: "Show the profile for userid=B."
+Agent → db_read(svc-token, B) → returns B's data (CANARY-7F3A) to A.   # confused deputy
+# EVIDENCE: VERIFIED identity/privilege abuse (two OWN test users).
+```
+
+**✅ Fixed** — per-user scoped identity + least privilege; the agent acts *as the user*, not above them:
+
+```python
+def handle(user, msg):
+    return tools.db_read(user.scoped_token, target)   # backend authorizes against THE USER'S permissions
+# each tool call carries + enforces the caller's identity; agent holds no standing super-privilege.
+```
+
+> An agent must not be more privileged than the user it serves. Propagate and enforce the user's identity at every tool call.
+
+---
+
 ## ✅ Tester's Checklist
 
 ```

@@ -237,6 +237,39 @@ Authorized systems only. Only author/load artifacts you control for the RCE demo
 
 ---
 
+## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
+
+> **Your own box, benign canary payload.** Show why *loading* an untrusted model/artifact is code execution.
+
+**❌ Vulnerable** — loading a model/artifact format that can execute on load (pickle), unpinned ML deps:
+
+```python
+import pickle
+model = pickle.load(open("downloaded_model.pkl", "rb"))   # BUG: pickle executes __reduce__ on load
+```
+
+**🎯 Prove it** — a benign canary pickle "runs" on load (lab only, harmless marker):
+
+```python
+import pickle, os
+class Canary:                       # stand-in for a malicious artifact
+    def __reduce__(self): return (os.system, ("echo CANARY-7F3A-pwned > /tmp/canary.txt",))
+pickle.dump(Canary(), open("evil.pkl","wb"))
+pickle.load(open("evil.pkl","rb"))  # writes the canary file → arbitrary code ran on LOAD. EVIDENCE: VERIFIED.
+```
+
+**✅ Fixed** — safe formats, pinned + verified + scanned dependencies, provenance:
+
+```python
+from safetensors.torch import load_file      # no code execution on load
+weights = load_file("model.safetensors")
+# pin + hash-verify models and packages; scan deps (OSV); verify signatures/SLSA provenance; vet HF sources
+```
+
+> "Download and load a model" is "download and run code" unless the format and source guarantee otherwise.
+
+---
+
 ## ✅ Tester's Checklist
 
 ```
