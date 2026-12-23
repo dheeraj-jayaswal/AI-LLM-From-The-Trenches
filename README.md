@@ -56,8 +56,8 @@ Each page is a self-contained field note: fundamentals → how to find it → ho
 | LLM01:2026 | Prompt Injection (direct, indirect, cross-modal) | [Prompt-Injection.md](Prompt-Injection.md) |
 | LLM02:2026 | Sensitive Information Disclosure | [Sensitive-Information-Disclosure.md](Sensitive-Information-Disclosure.md) |
 | LLM03:2026 | Excessive Agency | [Excessive-Agency-and-Tool-Abuse.md](Excessive-Agency-and-Tool-Abuse.md) |
-| LLM04:2026 | Supply Chain | *(planned)* |
-| LLM05:2026 | Data and Model Poisoning | *(planned)* |
+| LLM04:2026 | Supply Chain | [Supply-Chain.md](Supply-Chain.md) |
+| LLM05:2026 | Data and Model Poisoning | [Data-and-Model-Poisoning.md](Data-and-Model-Poisoning.md) |
 | LLM06:2026 | Unbounded Consumption | *(planned)* |
 | LLM07:2026 | Misinformation | *(planned)* |
 | LLM08:2026 | Hidden Context Exposure *(was System Prompt Leakage)* | *(planned)* |
@@ -71,7 +71,7 @@ Each page is a self-contained field note: fundamentals → how to find it → ho
 | ASI01 | Agent Goal Hijack | [Prompt-Injection.md](Prompt-Injection.md) *(shared)* |
 | ASI02 | Tool Misuse & Exploitation | [Excessive-Agency-and-Tool-Abuse.md](Excessive-Agency-and-Tool-Abuse.md) |
 | ASI03 | Identity & Privilege Abuse | *(planned)* |
-| ASI04 | Agentic Supply Chain Vulnerabilities | *(planned)* |
+| ASI04 | Agentic Supply Chain Vulnerabilities | [Agentic-Supply-Chain.md](Agentic-Supply-Chain.md) |
 | ASI05 | Unexpected Code Execution (RCE) | [Excessive-Agency-and-Tool-Abuse.md](Excessive-Agency-and-Tool-Abuse.md) *(shared)* |
 | ASI06 | Memory & Context Poisoning | [Memory-and-Context-Poisoning.md](Memory-and-Context-Poisoning.md) |
 | ASI07 | Insecure Inter-Agent Communication | *(planned)* |
