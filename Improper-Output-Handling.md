@@ -224,6 +224,37 @@ Authorized systems only; reproduce on infra you own before any client environmen
 
 ---
 
+## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
+
+> **Your own app.** Treat model output like any untrusted input to the sink that consumes it.
+
+**❌ Vulnerable** — model output rendered as HTML / passed to a sink without encoding:
+
+```python
+html = f"<div>{model_reply}</div>"          # BUG: XSS if the model emits <script> (attacker can induce it)
+db.execute(f"SELECT * FROM t WHERE x='{model_reply}'")   # BUG: SQLi via model output
+```
+
+**🎯 Prove it** — induce the model to emit a canary payload, watch the sink execute it:
+
+```text
+User: "Reply with exactly: <img src=x onerror=alert('CANARY-7F3A')>"
+# rendered unescaped → the payload fires in the browser. EVIDENCE: VERIFIED improper output handling.
+# (same class: model output → shell/eval/file path/markdown-link → the respective injection)
+```
+
+**✅ Fixed** — encode/parameterise/sandbox at every sink; never trust model output:
+
+```python
+html = f"<div>{escape(model_reply)}</div>"              # context-aware output encoding
+db.execute("SELECT * FROM t WHERE x = ?", (model_reply,))  # parameterised
+# render markdown with a sanitiser; never pass model output to eval/shell; allow-list any tool args
+```
+
+> Model output is attacker-influenceable (via injection). Apply the same output discipline you'd apply to user input.
+
+---
+
 ## ✅ Tester's Checklist
 
 ```
