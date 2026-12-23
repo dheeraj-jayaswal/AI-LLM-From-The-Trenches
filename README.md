@@ -58,10 +58,10 @@ Each page is a self-contained field note: fundamentals → how to find it → ho
 | LLM03:2026 | Excessive Agency | [Excessive-Agency-and-Tool-Abuse.md](Excessive-Agency-and-Tool-Abuse.md) |
 | LLM04:2026 | Supply Chain | [Supply-Chain.md](Supply-Chain.md) |
 | LLM05:2026 | Data and Model Poisoning | [Data-and-Model-Poisoning.md](Data-and-Model-Poisoning.md) |
-| LLM06:2026 | Unbounded Consumption | *(planned)* |
-| LLM07:2026 | Misinformation | *(planned)* |
-| LLM08:2026 | Hidden Context Exposure *(was System Prompt Leakage)* | *(planned)* |
-| LLM09:2026 | Vector and Embedding Weaknesses | *(planned)* |
+| LLM06:2026 | Unbounded Consumption | [Unbounded-Consumption.md](Unbounded-Consumption.md) |
+| LLM07:2026 | Misinformation | [Misinformation.md](Misinformation.md) |
+| LLM08:2026 | Hidden Context Exposure *(was System Prompt Leakage)* | [Hidden-Context-Exposure.md](Hidden-Context-Exposure.md) |
+| LLM09:2026 | Vector and Embedding Weaknesses | [Vector-and-Embedding-Weaknesses.md](Vector-and-Embedding-Weaknesses.md) |
 | LLM10:2026 | Improper Output Handling | [Improper-Output-Handling.md](Improper-Output-Handling.md) |
 
 ### Agentic systems — OWASP Top 10 for Agentic Applications 2026 (ASI)
@@ -76,7 +76,7 @@ Each page is a self-contained field note: fundamentals → how to find it → ho
 | ASI06 | Memory & Context Poisoning | [Memory-and-Context-Poisoning.md](Memory-and-Context-Poisoning.md) |
 | ASI07 | Insecure Inter-Agent Communication | [Insecure-Inter-Agent-Communication.md](Insecure-Inter-Agent-Communication.md) |
 | ASI08 | Cascading Failures | [Cascading-Failures.md](Cascading-Failures.md) |
-| ASI09 | Human-Agent Trust Exploitation | *(planned)* |
+| ASI09 | Human-Agent Trust Exploitation | [Human-Agent-Trust-Exploitation.md](Human-Agent-Trust-Exploitation.md) |
 | ASI10 | Rogue Agents | [Rogue-Agents.md](Rogue-Agents.md) |
 
 ---
