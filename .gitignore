@@ -1,0 +1,22 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Local scratch / lab artifacts that should never be published
+*.local
+*.env
+.env
+scratch/
+labs/local/
+*.pcap
+*.har
+
+# Secrets — never commit (belt-and-suspenders; see SECURITY.md)
+*secret*
+*credential*
+*.key
+*.pem
