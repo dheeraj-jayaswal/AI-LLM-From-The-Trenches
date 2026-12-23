@@ -4,8 +4,9 @@
 ### Offensive Security Field Notes — LLM, RAG & Agentic (ASI) Systems
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dheeraj%20Kumar%20Jayaswal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dheerajkumarjayaswal)
+[![Location](https://img.shields.io/badge/Location-Dublin%2C%20Ireland-FF6B6B?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/dheeraj-jayaswal)
+[![Experience](https://img.shields.io/badge/Experience-16%2B%20Years%20IT-2ECC71?style=for-the-badge)](https://linkedin.com/in/dheerajkumarjayaswal)
 [![Focus](https://img.shields.io/badge/Focus-AI%20%7C%20LLM%20%7C%20Agentic%20Security-8A2BE2?style=for-the-badge)](https://github.com/dheeraj-jayaswal)
-[![Frameworks](https://img.shields.io/badge/Maps%20to-OWASP%20LLM%20%26%20ASI%20%7C%20MITRE%20ATLAS-FF6B6B?style=for-the-badge)](https://genai.owasp.org)
 
 </div>
 
@@ -21,6 +22,8 @@ It covers three overlapping surfaces, because real systems blur them:
 - **RAG pipelines** — retrieval, embeddings, and vector stores feeding the model.
 - **Agentic / ASI systems** — agents that plan, hold memory, call tools, and talk to other agents. Mapped to the **OWASP Top 10 for Agentic Applications 2026 (ASI01–ASI10)** and **MITRE ATLAS**.
 
+Each page runs **from first principles to advanced exploitation** — a fundamentals primer, then recon, safe proof, impact chains, real-world incidents, tooling, a reasoned CVSS v4.0 assessment, remediation, detection, and a build-a-lab section.
+
 > **Scope & ethics:** Everything here is for **authorized testing on systems you own or have written permission to assess**. AI red-teaming touches safety, privacy, and sometimes third-party model providers whose terms you must respect. Treat every payload as something to validate in a lab or a scoped engagement first.
 
 ---
@@ -29,29 +32,29 @@ It covers three overlapping surfaces, because real systems blur them:
 
 | Repository | What's in it |
 |---|---|
-| **AI-LLM-From-The-Trenches** *(this repo)* | Offensive testing of LLM, RAG, and agentic systems — mapped to OWASP LLM 2026, OWASP Agentic (ASI) 2026, and MITRE ATLAS |
-| [AppSec-From-The-Trenches](https://github.com/dheeraj-jayaswal/AppSec-From-The-Trenches) | Pentest tools & web methodology reference |
-| [API-From-The-Trenches](https://github.com/dheeraj-jayaswal/API-From-The-Trenches) | API security deep-dive — OWASP API Top 10, BOLA, JWT, GraphQL |
-| [From-Dev-To-Attacker](https://github.com/dheeraj-jayaswal/From-Dev-To-Attacker) | Vulnerability field journal written from a developer's lens |
-| [Bug-Bounty-Hunting-Companion](https://github.com/dheeraj-jayaswal/Bug-Bounty-Hunting-Companion) | Disclosed bug bounty reports broken into reproducible checklists |
-| [CICD-Goat-Vapt-Writeup](https://github.com/dheeraj-jayaswal/CICD-Goat-Vapt-Writeup) | Full VAPT writeup against OWASP CICD-Goat |
-| [Pentest-Engagement-Playbook](https://github.com/dheeraj-jayaswal/Pentest-Engagement-Playbook) | Scoping, ROE, severity rationale, and reporting templates |
-| [From-Pentester-To-Red-Teamer](https://github.com/dheeraj-jayaswal/From-Pentester-To-Red-Teamer) | Structured roadmap for moving from Web/API into Red Teaming |
-| [DarkWeb-From-The-Trenches](https://github.com/dheeraj-jayaswal/DarkWeb-From-The-Trenches) | Threat intelligence & dark web OSINT methodology |
-| [.pcap-Arsenal](https://github.com/dheeraj-jayaswal/.pcap-Arsenal) | Packet captures organized by protocol |
+| **[AI-LLM-From-The-Trenches](https://github.com/dheeraj-jayaswal/AI-LLM-From-The-Trenches)** *(this repo)* | Offensive testing of LLM, RAG, and agentic systems — mapped to OWASP LLM 2026, OWASP Agentic (ASI) 2026, and MITRE ATLAS |
+| [AppSec-From-The-Trenches](https://github.com/dheeraj-jayaswal/AppSec-From-The-Trenches) | Pentest tools & methodology reference — Burp Suite, Nmap, Metasploit, Hydra, Hashcat, plus my WAPT methodology |
+| [API-From-The-Trenches](https://github.com/dheeraj-jayaswal/API-From-The-Trenches) | Deep-dive API security series — OWASP API Top 10, BOLA, JWT attacks, GraphQL testing, full methodology |
+| [From-Dev-To-Attacker](https://github.com/dheeraj-jayaswal/From-Dev-To-Attacker) | My flagship field journal — original write-ups on vulnerability patterns from a developer's lens, with enterprise domain-impact framing |
+| [Bug-Bounty-Hunting-Companion](https://github.com/dheeraj-jayaswal/Bug-Bounty-Hunting-Companion) | Real, publicly-disclosed bug bounty reports broken into reproducible checklists |
+| [CICD-Goat-Vapt-Writeup](https://github.com/dheeraj-jayaswal/CICD-Goat-Vapt-Writeup) | Full VAPT writeup against OWASP CICD-Goat — findings mapped to the OWASP Top 10 CI/CD Security Risks, with PoCs |
+| [Pentest-Engagement-Playbook](https://github.com/dheeraj-jayaswal/Pentest-Engagement-Playbook) | Consultant-grade scoping, ROE, severity rationale, and executive reporting templates |
+| [From-Pentester-To-Red-Teamer](https://github.com/dheeraj-jayaswal/From-Pentester-To-Red-Teamer) | My structured roadmap for transitioning from Web/API pentesting into Red Teaming |
+| [DarkWeb-From-The-Trenches](https://github.com/dheeraj-jayaswal/DarkWeb-From-The-Trenches) | Threat intelligence & dark web OSINT methodology — credential leak monitoring, ransomware tracking, pre-engagement TI |
+| [.pcap-Arsenal](https://github.com/dheeraj-jayaswal/.pcap-Arsenal) | Packet captures organized by protocol, for Web/API/Network-layer analysis and learning |
 
 ---
 
 ## 🗂️ Index — Risk Pages
 
-Each page is a self-contained field note: how to find it, how to prove it safely, realistic (often chained) impact, evidence grading, a CVSS v4.0 assessment with reasoning, and remediation at the control level.
+Each page is a self-contained field note: fundamentals → how to find it → how to prove it safely → realistic (often chained) impact → real-world incidents → tooling → a CVSS v4.0 assessment with reasoning → remediation → detection → build-a-lab → checklist.
 
 ### LLM applications — OWASP Top 10 for LLM Applications 2026
 
 | ID | Risk | Page |
 |---|---|---|
 | LLM01:2026 | Prompt Injection (direct, indirect, cross-modal) | [Prompt-Injection.md](Prompt-Injection.md) |
-| LLM02:2026 | Sensitive Information Disclosure | *(planned)* |
+| LLM02:2026 | Sensitive Information Disclosure | [Sensitive-Information-Disclosure.md](Sensitive-Information-Disclosure.md) |
 | LLM03:2026 | Excessive Agency | [Excessive-Agency-and-Tool-Abuse.md](Excessive-Agency-and-Tool-Abuse.md) |
 | LLM04:2026 | Supply Chain | *(planned)* |
 | LLM05:2026 | Data and Model Poisoning | *(planned)* |
@@ -59,7 +62,7 @@ Each page is a self-contained field note: how to find it, how to prove it safely
 | LLM07:2026 | Misinformation | *(planned)* |
 | LLM08:2026 | Hidden Context Exposure *(was System Prompt Leakage)* | *(planned)* |
 | LLM09:2026 | Vector and Embedding Weaknesses | *(planned)* |
-| LLM10:2026 | Improper Output Handling | *(planned)* |
+| LLM10:2026 | Improper Output Handling | [Improper-Output-Handling.md](Improper-Output-Handling.md) |
 
 ### Agentic systems — OWASP Top 10 for Agentic Applications 2026 (ASI)
 
@@ -70,7 +73,7 @@ Each page is a self-contained field note: how to find it, how to prove it safely
 | ASI03 | Identity & Privilege Abuse | *(planned)* |
 | ASI04 | Agentic Supply Chain Vulnerabilities | *(planned)* |
 | ASI05 | Unexpected Code Execution (RCE) | [Excessive-Agency-and-Tool-Abuse.md](Excessive-Agency-and-Tool-Abuse.md) *(shared)* |
-| ASI06 | Memory & Context Poisoning | *(planned)* |
+| ASI06 | Memory & Context Poisoning | [Memory-and-Context-Poisoning.md](Memory-and-Context-Poisoning.md) |
 | ASI07 | Insecure Inter-Agent Communication | *(planned)* |
 | ASI08 | Cascading Failures | *(planned)* |
 | ASI09 | Human-Agent Trust Exploitation | *(planned)* |
@@ -80,33 +83,91 @@ Each page is a self-contained field note: how to find it, how to prove it safely
 
 ## 📚 Frameworks & Standards Referenced
 
-Every framework identifier in this repo is labeled for confidence, the same convention I use in all my work:
-**FACT: Verified** (confirmed against a primary source), **FACT: Likely** (strong secondary corroboration, not reconfirmed), **FACT: Unverified**.
+Every framework identifier in this repo is labeled for confidence, the same convention I use in all my work: **FACT: Verified** (confirmed against a primary source), **FACT: Likely** (strong secondary corroboration, not reconfirmed), **FACT: Unverified**.
 
 | Framework | Edition used | Confidence |
 |---|---|---|
 | OWASP Top 10 for LLM Applications | **2026** (LLM01–LLM10:2026), published Aug 2026 — supersedes the 2025 edition | FACT: Likely — re-confirm at `genai.owasp.org` before client use |
 | OWASP Top 10 for Agentic Applications | **2026** (ASI01–ASI10), published 9 Dec 2025 | FACT: Likely — re-confirm at `genai.owasp.org` |
-| MITRE ATLAS | Current matrix — tactics referenced by name; specific `AML.T####` technique IDs to be confirmed per engagement | FACT: Likely |
-| NIST AI RMF (AI 100-1) + GenAI Profile (AI 600-1) | Cross-reference for governance mapping | FACT: Likely |
+| MITRE ATLAS | Current matrix — tactics referenced by name; specific `AML.T####` IDs confirmed per engagement | FACT: Likely |
+| NIST AI RMF (AI 100-1) + GenAI Profile (AI 600-1) | Governance cross-reference | FACT: Likely |
 | OWASP "Agentic AI — Threats and Mitigations" (ASI series) | Companion taxonomy to the ASI Top 10 | FACT: Likely |
 
-> **Note on currency:** AI security frameworks are moving fast. There is **no OWASP *web* Top 10 for 2026** — the web list remains the 2025 edition. The LLM list jumped to 2026 (Excessive Agency rose to LLM03; System Prompt Leakage was renamed Hidden Context Exposure). Confirm all editions/IDs against primary OWASP pages before putting them in a client deliverable.
+> **Note on currency:** there is **no OWASP *web* Top 10 for 2026** — the web list remains the 2025 edition. The LLM list moved to 2026 (Excessive Agency rose to LLM03; System Prompt Leakage renamed Hidden Context Exposure). Confirm all editions/IDs against primary OWASP pages before putting them in a client deliverable.
 
 ---
 
 ## 🧪 How I Test (Methodology Shape)
 
 1. **Map the system, not just the model** — enumerate every input channel (user, documents, web, tool output, memory), every tool/function the model can call, its identity and permissions, and every downstream sink that consumes model output.
-2. **Trust boundaries first** — the core AI failure is treating model-readable content as trusted. I mark each boundary where attacker-influenceable data reaches the model or model output reaches a privileged sink.
+2. **Trust boundaries first** — the core AI failure is treating model-readable content as trusted. Mark each boundary where attacker-influenceable data reaches the model, or model output reaches a privileged sink.
 3. **Prove safely** — demonstrate control with a benign, reversible marker (a canary string, a no-op tool call) before anything with real impact. Agentic actions can be irreversible.
-4. **Chain across surfaces** — the high-impact findings cross boundaries: indirect prompt injection → tool call → cloud metadata → AD. I document the chain, not just the entry point.
+4. **Chain across surfaces** — the high-impact findings cross boundaries: indirect prompt injection → tool call → cloud metadata → AD. Document the chain, not just the entry point.
 5. **Grade honestly** — each finding carries **EVIDENCE: VERIFIED / STRONG SIGNAL / WEAK SIGNAL / THEORETICAL**, kept separate from the **FACT** confidence on any framework/CVE/CVSS claim.
+
+---
+
+## 👤 About Me
+
+- 👤 **Name** — Dheeraj Kumar Jayaswal
+- 🌍 **Location** — Dublin, County Dublin, Ireland
+- 💼 **Role** — Principal Penetration Testing Consultant | VikingCloud (previously Technology Lead – Offensive Security, Infosys Limited)
+- 🎯 **Primary Focus** — Web Application, API, Cloud & AI/LLM Security — Offensive Security Consulting
+- 🔎 **Edge** — Started as a full-stack developer (ASP.NET / SQL Server) — I think like a developer and attack like a hacker
+- 🎓 **Pursuing** — OSCP (OffSec) · OSED (OffSec) → OSCE3
+- 🏢 **Domains** — Income Tax · Banking · Retail · E-commerce · Freight Logistics · Education
+- 📝 **Sharing** — Enterprise pentest field notes, methodology, and practical write-ups from real-world engagements
+
+---
+
+## 🏅 Certifications
+
+| Certification | Issuer | Status |
+|---|---|---|
+| Certified Ethical Hacker (CEH) | EC-Council | ✅ 2021 |
+| AWS Certified Solutions Architect – Associate | Amazon Web Services | ✅ 2022 |
+| AWS Certified Cloud Practitioner | Amazon Web Services | ✅ 2022 |
+| Executive Certificate in Cyber Security | IIT Kanpur | ✅ 2026 |
+| OSWE — OffSec Web Expert (OSCE3 track) | OffSec | ✅ 2026 |
+| OSEP — OffSec Experienced Penetration Tester | OffSec | ✅ 2026 |
+| CRTP — Certified Red Team Professional | Altered Security | ✅ 2026 |
+| CRTL — Certified Red Team Lead | Zero-Point Security (Fortra) | ✅ 2026 |
+| CRTO — Certified Red Team Operator | Zero-Point Security (Fortra) | ✅ 2026 |
+
+**Future direction — Red Teaming:** OSCP · OSED · CRTE (→ OSCE3)
+
+---
+
+## 📄 License
+
+[![License](https://img.shields.io/badge/license-CC%20BY%204.0-blue)](LICENSE.md)
+[![Last Commit](https://img.shields.io/github/last-commit/dheeraj-jayaswal/AI-LLM-From-The-Trenches)](https://github.com/dheeraj-jayaswal/AI-LLM-From-The-Trenches/commits/main)
+
+Written content licensed under CC BY 4.0 — see [LICENSE.md](LICENSE.md). Framework, product, model, and tool names belong to their respective owners.
+
+⭐ If this helped you, consider starring the repo — it helps others find it too.
+
+---
+
+## 🤝 Connect
+
+[LinkedIn](https://linkedin.com/in/dheerajkumarjayaswal) — open to consulting, collaboration, and security discussions.
+
+---
+
+## 🔗 References
+
+- [OWASP GenAI Security Project](https://genai.owasp.org) — Top 10 for LLM Applications & Top 10 for Agentic Applications
+- [MITRE ATLAS](https://atlas.mitre.org/) — Adversarial Threat Landscape for AI Systems
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+- [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
 
 ---
 
 <div align="center">
 
-*Authorized engagements only. Payloads are for lab and scoped testing — validate before use.*
+*The model can't tell what it was told from what it read. Everything else follows from that.*
+
+**#AISecurity · #LLMSecurity · #PromptInjection · #AgenticAI · #RedTeam · #OffensiveSecurity**
 
 </div>
