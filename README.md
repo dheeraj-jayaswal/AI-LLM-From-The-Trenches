@@ -70,14 +70,14 @@ Each page is a self-contained field note: fundamentals → how to find it → ho
 |---|---|---|
 | ASI01 | Agent Goal Hijack | [Prompt-Injection.md](Prompt-Injection.md) *(shared)* |
 | ASI02 | Tool Misuse & Exploitation | [Excessive-Agency-and-Tool-Abuse.md](Excessive-Agency-and-Tool-Abuse.md) |
-| ASI03 | Identity & Privilege Abuse | *(planned)* |
+| ASI03 | Identity & Privilege Abuse | [Identity-and-Privilege-Abuse.md](Identity-and-Privilege-Abuse.md) |
 | ASI04 | Agentic Supply Chain Vulnerabilities | [Agentic-Supply-Chain.md](Agentic-Supply-Chain.md) |
 | ASI05 | Unexpected Code Execution (RCE) | [Excessive-Agency-and-Tool-Abuse.md](Excessive-Agency-and-Tool-Abuse.md) *(shared)* |
 | ASI06 | Memory & Context Poisoning | [Memory-and-Context-Poisoning.md](Memory-and-Context-Poisoning.md) |
-| ASI07 | Insecure Inter-Agent Communication | *(planned)* |
-| ASI08 | Cascading Failures | *(planned)* |
+| ASI07 | Insecure Inter-Agent Communication | [Insecure-Inter-Agent-Communication.md](Insecure-Inter-Agent-Communication.md) |
+| ASI08 | Cascading Failures | [Cascading-Failures.md](Cascading-Failures.md) |
 | ASI09 | Human-Agent Trust Exploitation | *(planned)* |
-| ASI10 | Rogue Agents | *(planned)* |
+| ASI10 | Rogue Agents | [Rogue-Agents.md](Rogue-Agents.md) |
 
 ---
 
