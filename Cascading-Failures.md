@@ -235,6 +235,8 @@ Authorized systems only. Bound every cascade test (no-op/draft actions, lab pipe
 
 ## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
 
+> 🧪 **Runnable lab:** [`labs/cascading-failures/`](labs/cascading-failures/) — clone-and-run (`vulnerable_pipeline.py` → `fixed_pipeline.py`), offline, no API key.
+
 > **Your own multi-stage pipeline.** One bad output with no gate between stages amplifies down the chain.
 
 **❌ Vulnerable** — stages pass output straight to the next, no validation or circuit-breaker:
