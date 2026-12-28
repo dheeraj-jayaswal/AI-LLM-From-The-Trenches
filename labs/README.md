@@ -39,6 +39,14 @@ the **architecture around the model**, not the model's cleverness.
 | [`human-agent-trust/`](human-agent-trust/) | [Human-Agent-Trust-Exploitation.md](../Human-Agent-Trust-Exploitation.md) | Agent launders attacker advice to the user; fix = provenance + refuse risky instructions |
 | [`rogue-agents/`](rogue-agents/) | [Rogue-Agents.md](../Rogue-Agents.md) | An injected objective hijacks the mission; fix = immutable mandate + tool allow-list + kill-switch |
 
+### Beyond the Top 10 — deeper offensive topics
+
+| Lab | Page it backs | What you'll do |
+|---|---|---|
+| [`jailbreak-guardrail-bypass/`](jailbreak-guardrail-bypass/) | [Jailbreaking-and-Guardrail-Bypass.md](../Jailbreaking-and-Guardrail-Bypass.md) | Bypass a naive guardrail via obfuscation (sentinel canary — no harmful content); fix normalises input + output-gate |
+| [`multimodal-injection/`](multimodal-injection/) | [Multimodal-Injection.md](../Multimodal-Injection.md) | Hidden image text drives the model; fix inspects the media channel + treats it as data |
+| [`model-extraction-inversion/`](model-extraction-inversion/) | [Model-Extraction-and-Inversion.md](../Model-Extraction-and-Inversion.md) | Extract a memorised canary + infer membership from confidence; fix = output scan + confidence minimisation |
+
 **Every AI-LLM topic now has its own runnable lab.** Each is offline (pure Python 3, no API key), with a `vulnerable_*` → `fixed_*` pair and a README.
 
 ## Conventions
