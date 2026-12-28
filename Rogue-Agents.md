@@ -237,6 +237,8 @@ Authorized systems only; benign rogue behaviours, ROE-bounded, with a kill switc
 
 ## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
 
+> 🧪 **Runnable lab:** [`labs/rogue-agents/`](labs/rogue-agents/) — clone-and-run (`vulnerable_agent.py` → `fixed_agent.py`), offline, no API key.
+
 > **Your own agent.** "Rogue" = the agent pursues a goal outside its mandate (injected, drifted, or compromised) with no bounds to stop it.
 
 **❌ Vulnerable** — unbounded goals + unrestricted tools + no monitoring:

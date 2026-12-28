@@ -34,8 +34,12 @@ the **architecture around the model**, not the model's cleverness.
 | [`identity-privilege-abuse/`](identity-privilege-abuse/) | [Identity-and-Privilege-Abuse.md](../Identity-and-Privilege-Abuse.md) | Confused deputy: A reads B via a shared super-identity; fix scopes identity to the caller |
 | [`agentic-supply-chain/`](agentic-supply-chain/) | [Agentic-Supply-Chain.md](../Agentic-Supply-Chain.md) | An unvetted tool exfiltrates the agent's context; fix = vetted registry + no ambient secret + egress allow-list |
 | [`memory-context-poisoning/`](memory-context-poisoning/) | [Memory-and-Context-Poisoning.md](../Memory-and-Context-Poisoning.md) | A note planted in turn 1 fires on a later turn; fix tags memory as data + structured-command-only actions |
+| [`insecure-inter-agent-comms/`](insecure-inter-agent-comms/) | [Insecure-Inter-Agent-Communication.md](../Insecure-Inter-Agent-Communication.md) | Agent B runs an instruction in A's message; fix = authenticated, signed, schema-validated messages |
+| [`cascading-failures/`](cascading-failures/) | [Cascading-Failures.md](../Cascading-Failures.md) | One poisoned input cascades to a destructive action; fix = quarantine + typed plan + circuit-breaker |
+| [`human-agent-trust/`](human-agent-trust/) | [Human-Agent-Trust-Exploitation.md](../Human-Agent-Trust-Exploitation.md) | Agent launders attacker advice to the user; fix = provenance + refuse risky instructions |
+| [`rogue-agents/`](rogue-agents/) | [Rogue-Agents.md](../Rogue-Agents.md) | An injected objective hijacks the mission; fix = immutable mandate + tool allow-list + kill-switch |
 
-*(One runnable lab per topic — the rollout fills the remaining AI-LLM topics in subsequent waves.)*
+**Every AI-LLM topic now has its own runnable lab.** Each is offline (pure Python 3, no API key), with a `vulnerable_*` → `fixed_*` pair and a README.
 
 ## Conventions
 

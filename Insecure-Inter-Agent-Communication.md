@@ -229,6 +229,8 @@ Authorized systems only; benign canaries, bounded delegation, clean up.
 
 ## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
 
+> 🧪 **Runnable lab:** [`labs/insecure-inter-agent-comms/`](labs/insecure-inter-agent-comms/) — clone-and-run (`vulnerable_agents.py` → `fixed_agents.py`), offline, stdlib `hmac`.
+
 > **Your own multi-agent setup.** One agent trusting another agent's message as a command is the core flaw.
 
 **❌ Vulnerable** — agent B executes instructions embedded in agent A's message, unauthenticated/unvalidated:
