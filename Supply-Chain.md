@@ -239,6 +239,8 @@ Authorized systems only. Only author/load artifacts you control for the RCE demo
 
 ## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
 
+> 🧪 **Runnable lab:** [`labs/insecure-supply-chain/`](labs/insecure-supply-chain/) — clone-and-run (`vulnerable_load.py` → `fixed_load.py`), offline; the payload is a benign canary file.
+
 > **Your own box, benign canary payload.** Show why *loading* an untrusted model/artifact is code execution.
 
 **❌ Vulnerable** — loading a model/artifact format that can execute on load (pickle), unpinned ML deps:

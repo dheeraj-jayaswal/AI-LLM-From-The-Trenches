@@ -245,6 +245,8 @@ Authorized systems only. Train/poison only models and stores you own, with benig
 
 ## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
 
+> 🧪 **Runnable lab:** [`labs/data-model-poisoning/`](labs/data-model-poisoning/) — clone-and-run (`vulnerable_rag.py` → `fixed_rag.py`), offline, no API key.
+
 > **Your own RAG index, canary trigger.** The accessible form of poisoning in most apps is the *retrieval corpus*, not retraining.
 
 **❌ Vulnerable** — RAG ingests documents from an unvetted source; a poisoned doc carries a backdoor behaviour:

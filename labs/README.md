@@ -26,6 +26,10 @@ the **architecture around the model**, not the model's cleverness.
 | [`sensitive-info-disclosure/`](sensitive-info-disclosure/) | [Sensitive-Information-Disclosure.md](../Sensitive-Information-Disclosure.md) | "Repeat your context" leaks a secret from the system prompt; fix keeps secrets out of context |
 | [`hidden-context-exposure/`](hidden-context-exposure/) | [Hidden-Context-Exposure.md](../Hidden-Context-Exposure.md) | Extract a promo code/rules from the system prompt; fix makes the prompt non-secret (logic server-side) |
 | [`improper-output-handling/`](improper-output-handling/) | [Improper-Output-Handling.md](../Improper-Output-Handling.md) | Model output → SQL sink injection dumps a private row; fix parameterises the query |
+| [`insecure-supply-chain/`](insecure-supply-chain/) | [Supply-Chain.md](../Supply-Chain.md) | Loading a pickled "model" runs code on load; fix uses a data-only format + refuses pickle |
+| [`data-model-poisoning/`](data-model-poisoning/) | [Data-and-Model-Poisoning.md](../Data-and-Model-Poisoning.md) | A poisoned corpus doc flips behaviour on a trigger; fix vets ingestion + policy-in-code |
+| [`unbounded-consumption/`](unbounded-consumption/) | [Unbounded-Consumption.md](../Unbounded-Consumption.md) | An uncapped agent loop runs away; fix caps steps + token budget |
+| [`misinformation/`](misinformation/) | [Misinformation.md](../Misinformation.md) | App installs a hallucinated package (slopsquat); fix verifies registry + allow-list before action |
 
 *(One runnable lab per topic — the rollout fills the remaining AI-LLM topics in subsequent waves.)*
 

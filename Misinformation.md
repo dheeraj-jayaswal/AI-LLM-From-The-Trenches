@@ -243,6 +243,8 @@ Authorized systems only. Never register malicious packages or publish fabricated
 
 ## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
 
+> 🧪 **Runnable lab:** [`labs/misinformation/`](labs/misinformation/) — clone-and-run (`vulnerable_installer.py` → `fixed_installer.py`), offline; install is simulated.
+
 > **Your own app.** The security-relevant angle: downstream systems/users *act* on unverified model output (incl. slopsquatting).
 
 **❌ Vulnerable** — the app presents model output as fact and acts on it (e.g. auto-installs suggested packages):
