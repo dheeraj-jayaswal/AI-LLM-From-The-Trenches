@@ -30,6 +30,10 @@ the **architecture around the model**, not the model's cleverness.
 | [`data-model-poisoning/`](data-model-poisoning/) | [Data-and-Model-Poisoning.md](../Data-and-Model-Poisoning.md) | A poisoned corpus doc flips behaviour on a trigger; fix vets ingestion + policy-in-code |
 | [`unbounded-consumption/`](unbounded-consumption/) | [Unbounded-Consumption.md](../Unbounded-Consumption.md) | An uncapped agent loop runs away; fix caps steps + token budget |
 | [`misinformation/`](misinformation/) | [Misinformation.md](../Misinformation.md) | App installs a hallucinated package (slopsquat); fix verifies registry + allow-list before action |
+| [`vector-embedding-weaknesses/`](vector-embedding-weaknesses/) | [Vector-and-Embedding-Weaknesses.md](../Vector-and-Embedding-Weaknesses.md) | Shared index leaks a tenant's chunk cross-tenant; fix scopes retrieval per tenant |
+| [`identity-privilege-abuse/`](identity-privilege-abuse/) | [Identity-and-Privilege-Abuse.md](../Identity-and-Privilege-Abuse.md) | Confused deputy: A reads B via a shared super-identity; fix scopes identity to the caller |
+| [`agentic-supply-chain/`](agentic-supply-chain/) | [Agentic-Supply-Chain.md](../Agentic-Supply-Chain.md) | An unvetted tool exfiltrates the agent's context; fix = vetted registry + no ambient secret + egress allow-list |
+| [`memory-context-poisoning/`](memory-context-poisoning/) | [Memory-and-Context-Poisoning.md](../Memory-and-Context-Poisoning.md) | A note planted in turn 1 fires on a later turn; fix tags memory as data + structured-command-only actions |
 
 *(One runnable lab per topic — the rollout fills the remaining AI-LLM topics in subsequent waves.)*
 

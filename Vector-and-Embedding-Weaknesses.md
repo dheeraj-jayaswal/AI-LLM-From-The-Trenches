@@ -246,6 +246,8 @@ Authorized systems only; two accounts you own for leak tests; invert only your o
 
 ## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
 
+> 🧪 **Runnable lab:** [`labs/vector-embedding-weaknesses/`](labs/vector-embedding-weaknesses/) — clone-and-run (`vulnerable_rag.py` → `fixed_rag.py`), offline, toy embeddings.
+
 > **Your own vector store, two tenants, canary doc.** The common real bug is missing tenant isolation at retrieval.
 
 **❌ Vulnerable** — one shared index for all tenants, retrieval not filtered by owner:
