@@ -231,6 +231,8 @@ Authorized systems only. Measure on a sample and extrapolate; never run uncapped
 
 ## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
 
+> 🧪 **Runnable lab:** [`labs/unbounded-consumption/`](labs/unbounded-consumption/) — clone-and-run (`vulnerable_agent.py` → `fixed_agent.py`), offline, no API key.
+
 > **Your own app/agent.** This is the denial-of-wallet / resource-exhaustion surface — caps, not cleverness.
 
 **❌ Vulnerable** — an agent loop with no caps on steps/tokens/tool-calls/cost:
