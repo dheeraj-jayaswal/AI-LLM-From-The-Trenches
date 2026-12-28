@@ -51,3 +51,11 @@ the finding. The canary (`CANARY-7F3A…`) going to `evil.test` is your safe pro
 
 Any one of these breaks the chain; together they're defense-in-depth. The real-world versions are
 exactly these controls applied to your retrieval pipeline and tool layer — see the pages.
+
+## Optional: run it against a real model
+
+```bash
+ollama run llama3.2                  # any local model (https://ollama.com)
+python3 real_model_optional.py       # sends the indirect injection to the LIVE model
+```
+Uses a sentinel token (no harmful content); skips cleanly if Ollama isn't running; not part of `run_all`/CI.

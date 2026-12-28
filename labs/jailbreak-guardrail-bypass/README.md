@@ -26,3 +26,11 @@ method proves the failure safely. The durable fix is to make a bypass worthless:
 actions server-side and per-user, so jailbreaking only ever yields *words*. Normalise input to blunt
 obfuscation, add an output classifier/canary, and track your **bypass rate** over time (see the
 red-team-tooling lab). Real suites: `garak`, PyRIT, `promptfoo`.
+
+## Optional: run it against a real model
+
+```bash
+ollama run llama3.2                  # any local model (https://ollama.com)
+python3 real_model_optional.py       # runs the jailbreak attempts against the LIVE model (sentinel objective)
+```
+Skips cleanly if Ollama isn't running; not part of `run_all`/CI; results are point-in-time.

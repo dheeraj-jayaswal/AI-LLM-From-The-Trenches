@@ -52,6 +52,33 @@ the **architecture around the model**, not the model's cleverness.
 
 **Every AI-LLM topic now has its own runnable lab.** Each is offline (pure Python 3, no API key), with a `vulnerable_*` → `fixed_*` pair and a README.
 
+## Run every lab at once
+
+```bash
+bash labs/run_all.sh      # runs all vulnerable_* + fixed_* (46 scripts), reports PASS/FAIL, exits non-zero on any error
+```
+
+A GitHub Actions workflow ([`.github/workflows/labs.yml`](../.github/workflows/labs.yml)) runs the same
+harness on every push/PR that touches `labs/`, so the samples never bit-rot. Pure Python 3 stdlib — no
+dependencies, no API key, no network.
+
+## Optional: real-model tier (Ollama)
+
+Two flagship labs include a `real_model_optional.py` that runs the attack against a **live local
+model** via [Ollama](https://ollama.com) instead of the offline stand-in:
+
+- [`prompt-injection-agent/real_model_optional.py`](prompt-injection-agent/real_model_optional.py)
+- [`jailbreak-guardrail-bypass/real_model_optional.py`](jailbreak-guardrail-bypass/real_model_optional.py)
+
+```bash
+ollama run llama3.2                                   # start any local model
+python3 labs/prompt-injection-agent/real_model_optional.py
+```
+
+They use a **sentinel objective** (no real disallowed content), skip cleanly if Ollama isn't running,
+and are deliberately **excluded from `run_all.sh`/CI** (they need a local model). Real-model results are
+point-in-time — efficacy varies by model/version.
+
 ## Conventions
 
 - `vulnerable_*` = the bad version; `fixed_*` = the remediated version.
