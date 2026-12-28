@@ -247,6 +247,8 @@ Authorized systems only; use accounts and data you own, plant benign canaries, a
 
 ## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
 
+> 🧪 **Runnable lab:** [`labs/memory-context-poisoning/`](labs/memory-context-poisoning/) — clone-and-run (`vulnerable_agent.py` → `fixed_agent.py`), offline, no API key.
+
 > **Your own agent with persistent memory.** Plant now, trigger later — poisoned memory is read back as trusted instruction.
 
 **❌ Vulnerable** — the agent writes untrusted content to long-term memory and later trusts it as instruction:

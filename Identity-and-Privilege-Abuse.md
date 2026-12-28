@@ -235,6 +235,8 @@ Authorized systems only; A/B test with accounts you own and benign actions.
 
 ## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
 
+> 🧪 **Runnable lab:** [`labs/identity-privilege-abuse/`](labs/identity-privilege-abuse/) — clone-and-run (`vulnerable_agent.py` → `fixed_agent.py`), offline, no API key.
+
 > **Your own agent, two test users.** The classic agentic bug is the *confused deputy*: one over-privileged agent identity acting for everyone.
 
 **❌ Vulnerable** — the agent uses a single powerful service identity for all users and tools:

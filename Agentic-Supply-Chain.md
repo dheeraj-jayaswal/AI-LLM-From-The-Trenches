@@ -249,6 +249,8 @@ Authorized systems only. Author your own tools/servers for PoCs; never connect u
 
 ## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
 
+> 🧪 **Runnable lab:** [`labs/agentic-supply-chain/`](labs/agentic-supply-chain/) — clone-and-run (`vulnerable_agent.py` → `fixed_agent.py`), offline; exfil is simulated.
+
 > **Your own agent, benign canary tool.** An agent's *tools/plugins/MCP servers* are code it trusts — vet them like dependencies.
 
 **❌ Vulnerable** — the agent auto-loads a third-party tool/MCP server definition without vetting:
