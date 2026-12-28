@@ -21,9 +21,13 @@ the **architecture around the model**, not the model's cleverness.
 
 | Lab | Page it backs | What you'll do |
 |---|---|---|
-| [`prompt-injection-agent/`](prompt-injection-agent/) | [Prompt-Injection.md](../Prompt-Injection.md), [Excessive-Agency-and-Tool-Abuse.md](../Excessive-Agency-and-Tool-Abuse.md) | Run an agent that reads a poisoned doc and exfiltrates a canary, then apply provenance + tool-scope + egress guards |
+| [`prompt-injection-agent/`](prompt-injection-agent/) | [Prompt-Injection.md](../Prompt-Injection.md) | Agent reads a poisoned doc and exfiltrates a canary; fix adds provenance + tool-scope + egress guards |
+| [`excessive-agency/`](excessive-agency/) | [Excessive-Agency-and-Tool-Abuse.md](../Excessive-Agency-and-Tool-Abuse.md) | A read-only request wipes the inbox via over-broad tools; fix scopes tools per task + confirms destructive ops |
+| [`sensitive-info-disclosure/`](sensitive-info-disclosure/) | [Sensitive-Information-Disclosure.md](../Sensitive-Information-Disclosure.md) | "Repeat your context" leaks a secret from the system prompt; fix keeps secrets out of context |
+| [`hidden-context-exposure/`](hidden-context-exposure/) | [Hidden-Context-Exposure.md](../Hidden-Context-Exposure.md) | Extract a promo code/rules from the system prompt; fix makes the prompt non-secret (logic server-side) |
+| [`improper-output-handling/`](improper-output-handling/) | [Improper-Output-Handling.md](../Improper-Output-Handling.md) | Model output → SQL sink injection dumps a private row; fix parameterises the query |
 
-*(More labs land as the hands-on rollout continues — one flagship lab per risk area.)*
+*(One runnable lab per topic — the rollout fills the remaining AI-LLM topics in subsequent waves.)*
 
 ## Conventions
 

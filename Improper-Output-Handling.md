@@ -226,6 +226,8 @@ Authorized systems only; reproduce on infra you own before any client environmen
 
 ## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
 
+> 🧪 **Runnable lab:** [`labs/improper-output-handling/`](labs/improper-output-handling/) — clone-and-run SQLi demo (`vulnerable_app.py` → `fixed_app.py`), stdlib `sqlite3`, no API key.
+
 > **Your own app.** Treat model output like any untrusted input to the sink that consumes it.
 
 **❌ Vulnerable** — model output rendered as HTML / passed to a sink without encoding:

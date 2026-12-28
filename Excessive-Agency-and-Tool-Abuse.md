@@ -348,7 +348,7 @@ Authorized engagements only. Reproduce chains in your own lab before taking them
 
 ## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
 
-> **Runs offline — pure Python 3, no API key.** Shares the flagship lab: **[`labs/prompt-injection-agent/`](labs/prompt-injection-agent/)** — viewed here through the *agency/tool* lens rather than the injection entry point.
+> 🧪 **Runnable lab:** [`labs/excessive-agency/`](labs/excessive-agency/) — dedicated clone-and-run demo (`vulnerable_agent.py` → `fixed_agent.py`): a read-only request wipes the inbox, then tool-scope + confirmation stop it. Offline, no API key.
 
 **❌ Vulnerable — excessive agency** — the agent can call any tool with any args, and nothing scopes tools to the request or guards sensitive egress:
 
