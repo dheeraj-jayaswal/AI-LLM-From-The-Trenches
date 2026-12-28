@@ -225,6 +225,8 @@ Authorized systems only; use canaries/fake secrets in your own lab prompt. If a 
 
 ## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
 
+> 🧪 **Runnable lab:** [`labs/hidden-context-exposure/`](labs/hidden-context-exposure/) — clone-and-run (`vulnerable_app.py` → `fixed_app.py`), offline, no API key.
+
 > **Your own app.** System-prompt / hidden-context extraction — and why the fix is "assume it's public," not "hide harder."
 
 **❌ Vulnerable** — the system prompt holds logic/secrets the app assumes stay hidden:

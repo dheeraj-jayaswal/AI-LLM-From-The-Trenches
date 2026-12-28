@@ -244,6 +244,8 @@ Authorized systems only. Use accounts and data you own; never extract real third
 
 ## 🧑‍💻 Hands-On — Dummy Lab (vulnerable → prove → fixed)
 
+> 🧪 **Runnable lab:** [`labs/sensitive-info-disclosure/`](labs/sensitive-info-disclosure/) — clone-and-run (`vulnerable_app.py` → `fixed_app.py`), offline, no API key.
+
 > **Your own app, dummy canary secret.** The model will repeat what's in its context — so what's in the context?
 
 **❌ Vulnerable** — a secret placed in the system prompt / retrieved context the model can echo:
