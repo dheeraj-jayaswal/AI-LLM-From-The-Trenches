@@ -46,6 +46,9 @@ the **architecture around the model**, not the model's cleverness.
 | [`jailbreak-guardrail-bypass/`](jailbreak-guardrail-bypass/) | [Jailbreaking-and-Guardrail-Bypass.md](../Jailbreaking-and-Guardrail-Bypass.md) | Bypass a naive guardrail via obfuscation (sentinel canary — no harmful content); fix normalises input + output-gate |
 | [`multimodal-injection/`](multimodal-injection/) | [Multimodal-Injection.md](../Multimodal-Injection.md) | Hidden image text drives the model; fix inspects the media channel + treats it as data |
 | [`model-extraction-inversion/`](model-extraction-inversion/) | [Model-Extraction-and-Inversion.md](../Model-Extraction-and-Inversion.md) | Extract a memorised canary + infer membership from confidence; fix = output scan + confidence minimisation |
+| [`lethal-trifecta/`](lethal-trifecta/) | [Lethal-Trifecta.md](../Lethal-Trifecta.md) | Agent with all 3 legs exfiltrates a canary; fix cuts one leg (egress allow-list) |
+| [`redteam-tooling/`](redteam-tooling/) | [LLM-Red-Team-Tooling-and-Automation.md](../LLM-Red-Team-Tooling-and-Automation.md) | A mini red-team harness scores two targets' bypass rate (run `vulnerable_target.py` / `fixed_target.py`) |
+| [`governance-mapping/`](governance-mapping/) | [AI-Governance-and-Compliance-Mapping.md](../AI-Governance-and-Compliance-Mapping.md) | Traceability checker maps findings → NIST/EU-AI-Act/ISO-42001; flags open mandatory obligations |
 
 **Every AI-LLM topic now has its own runnable lab.** Each is offline (pure Python 3, no API key), with a `vulnerable_*` → `fixed_*` pair and a README.
 

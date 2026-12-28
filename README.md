@@ -90,6 +90,9 @@ Disciplines the OWASP awareness lists fold into single entries, broken out to th
 | Jailbreaking & guardrail bypass (roleplay, crescendo, many-shot, encoding, refusal-suppression) | [Jailbreaking-and-Guardrail-Bypass.md](Jailbreaking-and-Guardrail-Bypass.md) |
 | Multimodal injection (image / audio / document, hidden text, Unicode-tag smuggling, QR) | [Multimodal-Injection.md](Multimodal-Injection.md) |
 | Model extraction, inversion, membership inference & training-data extraction | [Model-Extraction-and-Inversion.md](Model-Extraction-and-Inversion.md) |
+| The lethal trifecta (private data + untrusted content + external comms = exfiltration) | [Lethal-Trifecta.md](Lethal-Trifecta.md) |
+| LLM red-team tooling & automation (garak / PyRIT / promptfoo; bypass-rate metric, CI) | [LLM-Red-Team-Tooling-and-Automation.md](LLM-Red-Team-Tooling-and-Automation.md) |
+| AI governance & compliance mapping (NIST AI RMF · EU AI Act · ISO/IEC 42001) | [AI-Governance-and-Compliance-Mapping.md](AI-Governance-and-Compliance-Mapping.md) |
 
 ---
 
