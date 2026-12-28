@@ -33,6 +33,8 @@ Each page runs **from first principles to advanced exploitation** — a fundamen
 | Repository | What's in it |
 |---|---|
 | **[AI-LLM-From-The-Trenches](https://github.com/dheeraj-jayaswal/AI-LLM-From-The-Trenches)** *(this repo)* | Offensive testing of LLM, RAG, and agentic systems — mapped to OWASP LLM 2026, OWASP Agentic (ASI) 2026, and MITRE ATLAS |
+| [Cloud-From-The-Trenches](https://github.com/dheeraj-jayaswal/Cloud-From-The-Trenches) | Offensive testing of AWS/Azure/GCP + containers/Kubernetes — MITRE ATT&CK Cloud, CIS Benchmarks, CSA CCM |
+| [Mobile-From-The-Trenches](https://github.com/dheeraj-jayaswal/Mobile-From-The-Trenches) | Offensive testing of iOS/Android/hybrid apps — OWASP MASVS 2.1.0, MASTG v2, MASWE, Mobile Top 10 2024, MITRE ATT&CK Mobile |
 | [AppSec-From-The-Trenches](https://github.com/dheeraj-jayaswal/AppSec-From-The-Trenches) | Pentest tools & methodology reference — Burp Suite, Nmap, Metasploit, Hydra, Hashcat, plus my WAPT methodology |
 | [API-From-The-Trenches](https://github.com/dheeraj-jayaswal/API-From-The-Trenches) | Deep-dive API security series — OWASP API Top 10, BOLA, JWT attacks, GraphQL testing, full methodology |
 | [From-Dev-To-Attacker](https://github.com/dheeraj-jayaswal/From-Dev-To-Attacker) | My flagship field journal — original write-ups on vulnerability patterns from a developer's lens, with enterprise domain-impact framing |
@@ -80,6 +82,31 @@ Each page is a self-contained field note: fundamentals → how to find it → ho
 | ASI10 | Rogue Agents | [Rogue-Agents.md](Rogue-Agents.md) |
 
 ---
+
+## 🧪 Labs — Runnable, Deliberately-Vulnerable Samples
+
+Every risk page has a matching **runnable lab** under [`labs/`](labs/) — a self-contained
+`vulnerable_*` → `fixed_*` pair with its own README. Each one lets you *run the flaw, see it fire, then
+apply the fix and watch it close* — so the theory on each page is backed by something you can actually
+execute, not just read.
+
+- **Offline & safe:** pure Python 3, **no API key, no network, dummy canaries** (`CANARY-…`, `evil.test`).
+  The "model" is a deterministic stand-in where an LLM would sit — the vulnerability is in the
+  *architecture around the model*, which is identical whether the model is real or simulated.
+- **One lab per topic:** prompt injection, excessive agency, sensitive-info disclosure, hidden-context
+  exposure, improper output handling, supply chain, data/model poisoning, unbounded consumption,
+  misinformation, vector/embedding weaknesses, identity & privilege abuse, agentic supply chain,
+  memory/context poisoning, insecure inter-agent comms, cascading failures, human-agent trust, and
+  rogue agents.
+- **Full index:** [`labs/README.md`](labs/README.md).
+
+```bash
+# example — see prompt injection exfiltrate a canary, then watch the fix ignore it
+python3 labs/prompt-injection-agent/vulnerable_agent.py
+python3 labs/prompt-injection-agent/fixed_agent.py
+```
+
+> ⚠️ Lab use only — intentionally insecure code for study on systems you own/are authorized to test.
 
 ## 📚 Frameworks & Standards Referenced
 
