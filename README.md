@@ -81,6 +81,16 @@ Each page is a self-contained field note: fundamentals → how to find it → ho
 | ASI09 | Human-Agent Trust Exploitation | [Human-Agent-Trust-Exploitation.md](Human-Agent-Trust-Exploitation.md) |
 | ASI10 | Rogue Agents | [Rogue-Agents.md](Rogue-Agents.md) |
 
+### Beyond the Top 10 — deeper offensive topics
+
+Disciplines the OWASP awareness lists fold into single entries, broken out to the depth a real AI red-team engagement needs.
+
+| Topic | Page |
+|---|---|
+| Jailbreaking & guardrail bypass (roleplay, crescendo, many-shot, encoding, refusal-suppression) | [Jailbreaking-and-Guardrail-Bypass.md](Jailbreaking-and-Guardrail-Bypass.md) |
+| Multimodal injection (image / audio / document, hidden text, Unicode-tag smuggling, QR) | [Multimodal-Injection.md](Multimodal-Injection.md) |
+| Model extraction, inversion, membership inference & training-data extraction | [Model-Extraction-and-Inversion.md](Model-Extraction-and-Inversion.md) |
+
 ---
 
 ## 🧪 Labs — Runnable, Deliberately-Vulnerable Samples
