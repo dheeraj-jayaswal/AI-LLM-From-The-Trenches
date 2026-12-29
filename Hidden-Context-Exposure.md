@@ -273,7 +273,7 @@ system = "You are Assistant. Entitlements and codes are issued by the backend af
 ## 🔎 Remaining Uncertainty / FACT Summary
 
 - **FACT: Likely** — OWASP LLM08:2026 (Hidden Context Exposure, renamed/broadened from LLM07:2025 System Prompt Leakage). Re-confirm at `genai.owasp.org`.
-- **FACT: Likely (class)** — routine system-prompt extraction and secrets-in-prompts; cite a specific example. 
+- **FACT: Likely (class)** — routine system-prompt extraction and secrets-in-prompts; cite a specific example.
 - **FACT: Verified** — EchoLeak / CVE-2025-32711 (information disclosure) as the broad precedent.
 - **FACT: Unverified** — specific MITRE ATLAS IDs not asserted; map per engagement.
 - **EVIDENCE note** — CVSS vector is a reasoned per-scenario assessment; severity depends on hidden-context contents.
